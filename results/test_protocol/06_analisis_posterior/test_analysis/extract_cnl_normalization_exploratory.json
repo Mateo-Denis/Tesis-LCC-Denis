@@ -1,0 +1,298 @@
+{
+  "conditions": {
+    "adapter_few_shot": {
+      "test_fallacy_heldout": {
+        "after": {
+          "failures": 1,
+          "hits": 159
+        },
+        "before": {
+          "failures": 160,
+          "hits": 0
+        },
+        "rows": 160
+      },
+      "test_gen": {
+        "after": {
+          "failures": 14,
+          "hits": 206
+        },
+        "before": {
+          "failures": 213,
+          "hits": 7
+        },
+        "rows": 220
+      }
+    },
+    "adapter_zero_shot": {
+      "test_fallacy_heldout": {
+        "after": {
+          "failures": 4,
+          "hits": 156
+        },
+        "before": {
+          "failures": 4,
+          "hits": 156
+        },
+        "rows": 160
+      },
+      "test_gen": {
+        "after": {
+          "failures": 13,
+          "hits": 207
+        },
+        "before": {
+          "failures": 19,
+          "hits": 201
+        },
+        "rows": 220
+      }
+    },
+    "base_few_shot": {
+      "test_fallacy_heldout": {
+        "after": {
+          "failures": 67,
+          "hits": 93
+        },
+        "after_failure_categories": {
+          "invalid_schema": 4,
+          "json_invalid": 2,
+          "no_parseable_cnl": 48,
+          "parseable_other_structure": 13
+        },
+        "after_failure_ids": {
+          "invalid_schema": [
+            "e47bd1bbc280649f",
+            "7cd8994702606a66",
+            "938ae0fba2ff14a3",
+            "1a51ea416be059d9"
+          ],
+          "json_invalid": [
+            "620223447d281359",
+            "6add48ba17997cf0"
+          ],
+          "no_parseable_cnl": [
+            "331faadb0561da21",
+            "c7905cb6a71aac57",
+            "9588819178898e68",
+            "d4836a080f05dc48",
+            "6a88ec0d78137fbe",
+            "c68188243facb750",
+            "d8cfc823fcf46d8f",
+            "3c41c4b9f71c7cf1",
+            "01c06d5541357bb1",
+            "3455e0b9e1cfee2f",
+            "8b7816c0c3b69017",
+            "35f53988cd40419b",
+            "b81b2c84fb92954c",
+            "51eadf12825d4f3c",
+            "3dda0283049651bd",
+            "4f849b6a6dea3a17",
+            "501cf7791d8d17ea",
+            "03b8bdc81e9bed50",
+            "4efa190d7a813174",
+            "6ff7a99c056c6717",
+            "29192bf44bc1ec9f",
+            "8fbce880a8e53d99",
+            "b841ca8160d7bd66",
+            "a965dfd891828dc3",
+            "5e1a796b7a4cace4",
+            "27116b1de1cbdef0",
+            "a56b6425f41c3f30",
+            "dbc5720992353567",
+            "98a779554ba37da5",
+            "eaafd49dc3204cd6",
+            "d6c6491a8bb3492e",
+            "4387ebfe50612384",
+            "a36a6366ab778266",
+            "af5b3516dc6a813c",
+            "649f2b752bc93ee7",
+            "b3cb31eb88507df8",
+            "fa86ce3348b62603",
+            "b0e929259d80ff50",
+            "e9c8ebd736386c78",
+            "553d1445bcf855dc",
+            "5cbb0550d6549400",
+            "a4abb0ceabec7bd4",
+            "03511ea1c124108c",
+            "63bc0a5bc24d7f0d",
+            "24d81d3a97e8112f",
+            "559cedb5b243c04d",
+            "0d6c95e3b253f8d6",
+            "955484f40a9fa382"
+          ],
+          "parseable_other_structure": [
+            "33cb360baf6d868f",
+            "f489aa1d47128ede",
+            "7a9c032139791c24",
+            "513a7d86079320b1",
+            "d079554c2acfd4fb",
+            "b6b70d66c01278ac",
+            "f426731c951efe37",
+            "60513fe4211f099b",
+            "5babc75c597dc335",
+            "6403a62786ae133f",
+            "bc1af60c4afa2615",
+            "17ddc67ea2398267",
+            "ab1894e863dc54e9"
+          ]
+        },
+        "before": {
+          "failures": 160,
+          "hits": 0
+        },
+        "rows": 160
+      },
+      "test_gen": {
+        "after": {
+          "failures": 113,
+          "hits": 107
+        },
+        "after_failure_categories": {
+          "invalid_schema": 8,
+          "json_invalid": 5,
+          "no_parseable_cnl": 54,
+          "parseable_other_structure": 46
+        },
+        "after_failure_ids": {
+          "invalid_schema": [
+            "3e2c87df42fe3f59",
+            "892e0e1add88a0ee",
+            "dccbcf0772475e2a",
+            "da3b9679f52dc3cd",
+            "a8dc0c3e3ec4d496",
+            "2dacdb423021661b",
+            "e1760ad9a0ab1a28",
+            "2b532e9db05b92fc"
+          ],
+          "json_invalid": [
+            "882a48362fbca3d1",
+            "cf9f15a9559c83bc",
+            "80b4b01ad32d674c",
+            "9d3284bfef9ef6a1",
+            "8e36cb8ea259d0d9"
+          ],
+          "no_parseable_cnl": [
+            "97ec75e645eaa759",
+            "595a82ac03628576",
+            "645faeb9fe7db423",
+            "381bad0667ebe161",
+            "73c4f683fcc0d81c",
+            "6b2bbfad50f3d112",
+            "a56b5cbfce4d1f83",
+            "21bc67a331f91925",
+            "ab36864fe66162a5",
+            "bb09ebd3c5898476",
+            "46d6297b4fd1712a",
+            "4b3eec98cae0d504",
+            "ac70c09b9a919b41",
+            "2126b27aa069a4d2",
+            "6ac10dbcf7d75e02",
+            "37b8fb2f5b9bf239",
+            "110526e325981f50",
+            "5d27f3d5c1730202",
+            "f5cced6ad8a12562",
+            "34f2082d10a4c184",
+            "79ed101a11bf368c",
+            "d1ef75c8060edf84",
+            "12ce906b88ec7156",
+            "5bbab0714e1c3190",
+            "f97af790948f727f",
+            "bde02a13acd383fa",
+            "eaa536db7b6b647c",
+            "7907a2dbf34add0d",
+            "6e3572aa42fbb2a2",
+            "7503c8b1e9fd0b3c",
+            "dbfca034e186096c",
+            "7ae14d71f77ca4bc",
+            "ef6c4a8b28d51b69",
+            "629ec44e20fd0585",
+            "311c9fe323bd11f3",
+            "7cde12ff8e7cedb5",
+            "fb37b0b12d3f15be",
+            "2acd49f430b04eb4",
+            "10257528d8947ff7",
+            "b2d03f4defec0730",
+            "0bab9969a8ce9361",
+            "a97d4977a5504d44",
+            "d9b4c34df1e91a77",
+            "6c8f4dfc9477ec5e",
+            "e4eb6afe280080f1",
+            "bc2fc9f271fcb1dc",
+            "88be3043e703b397",
+            "f9b5d493c2f1e11c",
+            "ae9d9d2b5299ac26",
+            "aad0b0c4b48d38db",
+            "036af42b666072c2",
+            "497722b2a9b1842c",
+            "1b0a7c217d15a72f",
+            "a6c5f71c87983326"
+          ],
+          "parseable_other_structure": [
+            "94b4a3bebd84f589",
+            "aa38d31a476eb6ea",
+            "b716bdb680218364",
+            "ee926b6ae0101f1f",
+            "cff1c7aa9a1a7c0a",
+            "d8ce0717e3f238c4",
+            "b7d7c08572b011c7",
+            "df7627895539b73b",
+            "be05056ef5efc3bb",
+            "434b539832d33230",
+            "814764273ba00f21",
+            "fe93299feaef2b4a",
+            "6b1f80dd793d30dd",
+            "0bd8c6031902d2ad",
+            "1481a43ff784a1d9",
+            "7f36f7007c4400f8",
+            "e6435eaac8354343",
+            "04c955effaaf460a",
+            "fa16e3b31e0a89c9",
+            "c48a7294008c15f2",
+            "1f3c4b747c49a4ee",
+            "4b21eb017ac35da3",
+            "367220f73db88ba6",
+            "67379d86a0482c40",
+            "e3294b5995074bc1",
+            "1ffca650afb55b8f",
+            "fc0475b9507755d5",
+            "0d753af3c054a5c6",
+            "21c9ba87c5df1c41",
+            "e235a6dfc4bfbdf3",
+            "e5e93e191e0baffd",
+            "34e86ba05ad19114",
+            "b8a783accd1615bd",
+            "4d8f9dc6596d1572",
+            "495a653d88e72560",
+            "b176e9ff7c07364c",
+            "93cf76b657a57cdc",
+            "cdc3a6595c98ab16",
+            "3dc98ed382422ba0",
+            "59be9ea9fa8abcc6",
+            "6927f6bd1f144a9b",
+            "2e881da465b3fe6f",
+            "f794ce30449e3c06",
+            "0ddcf84bd0911450",
+            "64d6bb7c008a72df",
+            "6c5387d31b4a8535"
+          ]
+        },
+        "before": {
+          "failures": 220,
+          "hits": 0
+        },
+        "rows": 220
+      }
+    }
+  },
+  "label": "exploratorio, posterior al test",
+  "normalization": {
+    "fields": [
+      "symbols values",
+      "premises",
+      "conclusion"
+    ],
+    "remove_one_final_period": true,
+    "strip_leading_and_trailing_whitespace": true
+  }
+}

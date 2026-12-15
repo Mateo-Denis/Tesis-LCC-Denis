@@ -1,0 +1,133 @@
+{
+  "algorithm": "SHA-256",
+  "scope": {
+    "adapter_package": [
+      {
+        "path": "models/runs/M_modular/README.md",
+        "sha256": "3905f668ef3089a25cb4856870cb0038b7144ac32f25500ba2a08e44a04c684a",
+        "size_bytes": 5228
+      },
+      {
+        "path": "models/runs/M_modular/adapter_config.json",
+        "sha256": "5a32316b6764f913c7b76892fc2c82d2be98d396926601cde585d5212634799c",
+        "size_bytes": 1193
+      },
+      {
+        "path": "models/runs/M_modular/adapter_model.safetensors",
+        "sha256": "f8f9df5e5e37834e62f235b535dde021ebfe8ab19e8435d8718843b354f13a79",
+        "size_bytes": 335604696
+      },
+      {
+        "path": "models/runs/M_modular/chat_template.jinja",
+        "sha256": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65",
+        "size_bytes": 4614
+      },
+      {
+        "path": "models/runs/M_modular/evaluation_results_full.json",
+        "sha256": "c2dea0d6852c54116226df5a22d4759ae0d289e74fe14e67fafd863d8696ee49",
+        "size_bytes": 321650
+      },
+      {
+        "path": "models/runs/M_modular/tokenizer.json",
+        "sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+        "size_bytes": 17209920
+      },
+      {
+        "path": "models/runs/M_modular/tokenizer_config.json",
+        "sha256": "4df2081b177e94b341bee23537686b7271acd3ae7193c7671218bc5b203135ea",
+        "size_bytes": 353
+      },
+      {
+        "path": "models/runs/M_modular/train_process.log",
+        "sha256": "e8284084b2b7921e7caceac1e8f839a4c196dae6032ce9b460d77d255931267c",
+        "size_bytes": 94778
+      },
+      {
+        "path": "models/runs/M_modular/training_args.bin",
+        "sha256": "974a8cba0b3207fdc35a16bf6c310542d1ff0c8ba32f09efce30e4ceb993900e",
+        "size_bytes": 5201
+      }
+    ],
+    "protocol_and_test_data": [
+      {
+        "path": "results/test_protocol/ergotts_manual_review_sample_seed43.jsonl",
+        "sha256": "d9ddaf3cbd720e458ba4c553b79a16b92f0b98b5ee33f4408d4d4242ce206e7e",
+        "size_bytes": 6500
+      },
+      {
+        "path": "results/test_protocol/few_shot_manifest.json",
+        "sha256": "80b1fc147f519dd79bc18bcd2c3b2faadc98ec1b4c427138f73184c5f8c35837",
+        "size_bytes": 832
+      },
+      {
+        "path": "results/test_protocol/prove_test_seed43.jsonl",
+        "sha256": "7add5b192c83d1523c592698231e022ff4be7dd411158a8eb48c42a3c13d1de8",
+        "size_bytes": 353598
+      },
+      {
+        "path": "results/test_protocol/prove_test_seed43_manifest.json",
+        "sha256": "ecd9c73ad5359a4fade05480e822c924f3585380379271662f58edbd2c12b473",
+        "size_bytes": 2161
+      },
+      {
+        "path": "results/test_protocol/training_environment_versions.json",
+        "sha256": "0175abd9dbfd88bae8a5b03a0eded936c6f28b7c1852b980349b6faad8ea7baa",
+        "size_bytes": 1052
+      }
+    ],
+    "scripts": [
+      {
+        "path": "results/test_protocol/evaluate_pipeline.py",
+        "sha256": "c33859d8aa707b20fcc8035e44bb0c691fdf5e4f7605bc067910a34b0ed41e69",
+        "size_bytes": 57964
+      },
+      {
+        "path": "results/test_protocol/generate_prove_test.py",
+        "sha256": "b404f0f67a8f302372f060d0116cc5921493bf7e659e242072b5e913a3c4bfdd",
+        "size_bytes": 18903
+      },
+      {
+        "path": "results/test_protocol/hash_artifacts.py",
+        "sha256": "7c0e97f5665fe04195d7ac6b2accbb0b68cba8efedea98aae7347a8d0e5c7177",
+        "size_bytes": 3029
+      },
+      {
+        "path": "results/test_protocol/prepare_blind_review.py",
+        "sha256": "a96697e2c62a8836edb11c4f4a6089cf445f7b83ead3bfa867d18d558513cb8d",
+        "size_bytes": 7349
+      }
+    ],
+    "training_and_evaluation_data": [
+      {
+        "path": "data/processed/eval_extract.jsonl",
+        "sha256": "7e04fadf80f344b8ec7f85be0aa053077663b8c9d6416abbc5049779499875c1",
+        "size_bytes": 763805
+      },
+      {
+        "path": "data/processed/eval_formalize.jsonl",
+        "sha256": "44522525ba9c25a3330c002d41f6c024abea439a16a008727a3c32fa10e0ee48",
+        "size_bytes": 427150
+      },
+      {
+        "path": "data/processed/eval_prove.jsonl",
+        "sha256": "87be915a5915136f503ed8805efa76c635c4611ae3f4f2cf977146076863e4a5",
+        "size_bytes": 60870
+      },
+      {
+        "path": "data/processed/modular_data_splits.json",
+        "sha256": "d819a8a40f8c81ca26e926d2bdbd2855c89f51b306da69b155214cb1c13655cc",
+        "size_bytes": 318264
+      },
+      {
+        "path": "data/processed/records.jsonl",
+        "sha256": "82c9d2b339f9d447b781f5808d8fd8373d81b986e6bc2d35b3c25a93ca512f0d",
+        "size_bytes": 4943799
+      },
+      {
+        "path": "data/processed/sft_modular_train.jsonl",
+        "sha256": "aea43f58426203d602d674f2336982ff89606d28923a8563f13cef27d739b090",
+        "size_bytes": 3406448
+      }
+    ]
+  }
+}

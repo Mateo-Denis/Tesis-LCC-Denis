@@ -1,0 +1,25 @@
+{
+  "composition_by_task": {
+    "extract": "two valid training examples",
+    "formalize": "two valid training examples",
+    "prove": "one valid and one invalid training example"
+  },
+  "examples_per_task": 2,
+  "ids_by_task": {
+    "extract": [
+      "0d98089430fc8b62ff500c9bf64998afb1b7320c",
+      "5d3d0ca568c04f29ea13da4a2bf27ccd0b500c85"
+    ],
+    "formalize": [
+      "408bc0ecf1ac52e0906fdf53df091142bdee1f48",
+      "cb7c62fe0f84d99b5e6cb9998d8c9b7179b0f247"
+    ],
+    "prove": [
+      "5dcbf3052d10dee9e1f44d63d43f27cd22270301",
+      "b18120a0b5f6e11341287944f81a7ac108e1a18f"
+    ]
+  },
+  "seed": 43,
+  "selection": "two fixed train examples per task; excludes validation and structure-heldout test partitions; test_gen is an intentional seen-structure domain-transfer set",
+  "source": "sft_modular_train.jsonl"
+}

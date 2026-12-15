@@ -1,0 +1,3404 @@
+{
+  "verdict": "NO APTO PARA ENTRENAR",
+  "total_records": 909,
+  "valid_records": 603,
+  "invalid_records": 306,
+  "stats_by_task": {
+    "formalize": {
+      "total": 300,
+      "ok": 300,
+      "bad": 0
+    },
+    "prove": {
+      "total": 309,
+      "ok": 303,
+      "bad": 6
+    },
+    "other": {
+      "total": 300,
+      "ok": 0,
+      "bad": 300
+    }
+  },
+  "stats_by_split": {
+    "val": {
+      "total": 131,
+      "ok": 102,
+      "bad": 29
+    },
+    "test_gen": {
+      "total": 92,
+      "ok": 45,
+      "bad": 47
+    },
+    "train": {
+      "total": 684,
+      "ok": 454,
+      "bad": 230
+    },
+    "test_fallacy_heldout": {
+      "total": 2,
+      "ok": 2,
+      "bad": 0
+    }
+  },
+  "error_reasons": {
+    "Tarea desconocida '...' (esperadas: ['...', '...', '...']).": 300,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L1).": 2,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L2).": 2,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L4).": 2,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L31).": 2,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L64).": 2,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L291).": 2,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L3).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L5).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L6).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L7).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L8).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L9).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L10).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L11).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L12).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L13).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L14).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L15).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L16).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L17).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L18).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L19).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L20).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L21).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L22).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L23).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L24).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L25).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L26).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L27).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L28).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L29).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L30).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L32).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L33).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L34).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L35).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L36).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L37).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L38).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L39).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L40).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L41).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L42).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L43).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L44).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L45).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L46).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L47).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L48).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L49).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L50).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L51).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L52).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L53).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L54).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L55).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L56).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L57).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L58).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L59).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L60).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L61).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L62).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L63).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L65).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L66).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L67).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L68).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L69).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L70).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L71).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L72).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L73).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L74).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L75).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L76).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L77).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L78).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L79).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L80).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L81).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L82).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L83).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L84).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L85).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L86).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L87).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L88).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L89).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L90).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L91).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L92).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L93).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L94).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L95).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L96).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L97).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L98).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L99).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L100).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L101).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L102).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L103).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L104).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L105).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L106).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L107).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L108).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L109).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L110).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L111).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L112).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L113).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L114).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L115).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L116).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L117).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L118).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L119).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L120).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L121).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L122).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L123).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L124).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L125).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L126).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L127).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L128).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L129).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L130).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L131).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L132).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L133).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L134).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L135).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L136).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L137).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L138).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L139).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L140).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L141).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L142).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L143).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L144).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L145).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L146).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L147).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L148).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L149).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L150).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L151).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L152).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L153).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L154).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L155).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L156).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L157).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L158).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L159).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L160).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L161).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L162).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L163).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L164).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L165).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L166).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L167).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L168).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L169).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L170).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L171).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L172).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L173).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L174).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L175).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L176).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L177).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L178).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L179).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L180).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L181).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L182).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L183).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L184).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L185).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L186).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L187).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L188).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L189).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L190).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L191).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L192).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L193).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L194).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L195).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L196).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L197).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L198).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L199).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L200).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L201).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L202).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L203).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L204).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L205).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L206).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L207).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L208).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L209).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L210).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L211).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L212).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L213).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L214).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L215).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L216).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L217).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L218).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L219).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L220).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L221).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L222).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L223).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L224).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L225).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L226).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L227).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L228).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L229).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L230).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L231).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L232).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L233).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L234).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L235).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L236).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L237).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L238).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L239).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L240).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L241).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L242).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L243).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L244).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L245).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L246).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L247).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L248).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L249).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L250).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L251).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L252).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L253).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L254).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L255).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L256).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L257).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L258).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L259).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L260).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L261).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L262).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L263).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L264).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L265).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L266).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L267).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L268).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L269).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L270).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L271).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L272).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L273).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L274).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L275).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L276).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L277).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L278).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L279).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L280).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L281).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L282).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L283).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L284).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L285).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L286).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L287).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L288).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L289).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L290).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L292).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L293).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L294).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L295).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L296).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L297).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L298).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L299).": 1,
+    "ID duplicado '...' (visto antes en sft_formalize.jsonl:L300).": 1
+  },
+  "bad_entries": [
+    {
+      "ref": "sft_prove.jsonl:L295",
+      "id": "3275f54af12366c5fda7939097254862e54676c3",
+      "task": "prove",
+      "split": "val",
+      "errors": [
+        "ID duplicado '3275f54af12366c5fda7939097254862e54676c3' (visto antes en sft_formalize.jsonl:L1)."
+      ]
+    },
+    {
+      "ref": "sft_prove.jsonl:L296",
+      "id": "aebb096362dc9c9ca33375853fddc1bb94fffc4b",
+      "task": "prove",
+      "split": "val",
+      "errors": [
+        "ID duplicado 'aebb096362dc9c9ca33375853fddc1bb94fffc4b' (visto antes en sft_formalize.jsonl:L2)."
+      ]
+    },
+    {
+      "ref": "sft_prove.jsonl:L297",
+      "id": "771a363b5d6393f2509da9bc438de845b31b2b24",
+      "task": "prove",
+      "split": "test_gen",
+      "errors": [
+        "ID duplicado '771a363b5d6393f2509da9bc438de845b31b2b24' (visto antes en sft_formalize.jsonl:L4)."
+      ]
+    },
+    {
+      "ref": "sft_prove.jsonl:L298",
+      "id": "352bf7dcde70aa6c8aca5104e12004641b5a744f",
+      "task": "prove",
+      "split": "train",
+      "errors": [
+        "ID duplicado '352bf7dcde70aa6c8aca5104e12004641b5a744f' (visto antes en sft_formalize.jsonl:L31)."
+      ]
+    },
+    {
+      "ref": "sft_prove.jsonl:L299",
+      "id": "500794712903887aafe47e567242a2c6089408e2",
+      "task": "prove",
+      "split": "train",
+      "errors": [
+        "ID duplicado '500794712903887aafe47e567242a2c6089408e2' (visto antes en sft_formalize.jsonl:L64)."
+      ]
+    },
+    {
+      "ref": "sft_prove.jsonl:L300",
+      "id": "540bad6542554662967d4d887a918cf2bfd2be42",
+      "task": "prove",
+      "split": "test_gen",
+      "errors": [
+        "ID duplicado '540bad6542554662967d4d887a918cf2bfd2be42' (visto antes en sft_formalize.jsonl:L291)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L1",
+      "id": "3275f54af12366c5fda7939097254862e54676c3",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '3275f54af12366c5fda7939097254862e54676c3' (visto antes en sft_formalize.jsonl:L1)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L2",
+      "id": "aebb096362dc9c9ca33375853fddc1bb94fffc4b",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'aebb096362dc9c9ca33375853fddc1bb94fffc4b' (visto antes en sft_formalize.jsonl:L2)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L3",
+      "id": "dade504875672b18cbd3d1c4f046602948f88ee7",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'dade504875672b18cbd3d1c4f046602948f88ee7' (visto antes en sft_formalize.jsonl:L3)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L4",
+      "id": "771a363b5d6393f2509da9bc438de845b31b2b24",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '771a363b5d6393f2509da9bc438de845b31b2b24' (visto antes en sft_formalize.jsonl:L4)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L5",
+      "id": "a27bbf98485467caa2af40396f4b43c69fb2c79f",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'a27bbf98485467caa2af40396f4b43c69fb2c79f' (visto antes en sft_formalize.jsonl:L5)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L6",
+      "id": "f62c730326fc3f29da71ef0c9da72d69b0864112",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'f62c730326fc3f29da71ef0c9da72d69b0864112' (visto antes en sft_formalize.jsonl:L6)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L7",
+      "id": "7c9a4fd832ea2d7f5112a4b35b73691f8fb9173f",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '7c9a4fd832ea2d7f5112a4b35b73691f8fb9173f' (visto antes en sft_formalize.jsonl:L7)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L8",
+      "id": "d7bb1a3411b2443c2f568ab2855153ba93f5d7d2",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'd7bb1a3411b2443c2f568ab2855153ba93f5d7d2' (visto antes en sft_formalize.jsonl:L8)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L9",
+      "id": "f13e3d4133717e3ad37dfaeab10201a0a76a5712",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'f13e3d4133717e3ad37dfaeab10201a0a76a5712' (visto antes en sft_formalize.jsonl:L9)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L10",
+      "id": "32ac61c145c21fa35cf251c2b27729c75f7a7f6c",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '32ac61c145c21fa35cf251c2b27729c75f7a7f6c' (visto antes en sft_formalize.jsonl:L10)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L11",
+      "id": "c65c7816d4aa31e544d3f0b9aeb24f5b738ebb16",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'c65c7816d4aa31e544d3f0b9aeb24f5b738ebb16' (visto antes en sft_formalize.jsonl:L11)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L12",
+      "id": "9ae1d31e6b9f1360ae8181a38d0fb81386db0ea6",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '9ae1d31e6b9f1360ae8181a38d0fb81386db0ea6' (visto antes en sft_formalize.jsonl:L12)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L13",
+      "id": "eeb993fb74eb80802a1d9e0cc538fcc55af41bff",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'eeb993fb74eb80802a1d9e0cc538fcc55af41bff' (visto antes en sft_formalize.jsonl:L13)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L14",
+      "id": "edc806ee113d656c477688ca60ef2d6b2ba6e58e",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'edc806ee113d656c477688ca60ef2d6b2ba6e58e' (visto antes en sft_formalize.jsonl:L14)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L15",
+      "id": "770d0d415982ca50f92b3fb21ba9c267701716e7",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '770d0d415982ca50f92b3fb21ba9c267701716e7' (visto antes en sft_formalize.jsonl:L15)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L16",
+      "id": "660c62cdc0ded9ddd17138ee0157b9961fa84405",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '660c62cdc0ded9ddd17138ee0157b9961fa84405' (visto antes en sft_formalize.jsonl:L16)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L17",
+      "id": "430302f824018c3dc3cb0ae618e7e837d3bd36f7",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '430302f824018c3dc3cb0ae618e7e837d3bd36f7' (visto antes en sft_formalize.jsonl:L17)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L18",
+      "id": "8f083c72573cfe6e23bed0b86f7eb2a81e65a413",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '8f083c72573cfe6e23bed0b86f7eb2a81e65a413' (visto antes en sft_formalize.jsonl:L18)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L19",
+      "id": "41d7285e8b11db1209485d2a21625431c69dafe9",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '41d7285e8b11db1209485d2a21625431c69dafe9' (visto antes en sft_formalize.jsonl:L19)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L20",
+      "id": "6fe728bdec0fefbb4058185b7a1e63452ba87350",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '6fe728bdec0fefbb4058185b7a1e63452ba87350' (visto antes en sft_formalize.jsonl:L20)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L21",
+      "id": "4151d60e5d5a4958df026611398b8e390df2cc2d",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '4151d60e5d5a4958df026611398b8e390df2cc2d' (visto antes en sft_formalize.jsonl:L21)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L22",
+      "id": "da8c8d7dc1c903403bf17a02df8bc0ee7598634d",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'da8c8d7dc1c903403bf17a02df8bc0ee7598634d' (visto antes en sft_formalize.jsonl:L22)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L23",
+      "id": "1e339b8f64115e33d65f82b748e053ac4b8f0cd3",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '1e339b8f64115e33d65f82b748e053ac4b8f0cd3' (visto antes en sft_formalize.jsonl:L23)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L24",
+      "id": "e88d51ba592994d3491e7e0483f4fa9ba6ef4896",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'e88d51ba592994d3491e7e0483f4fa9ba6ef4896' (visto antes en sft_formalize.jsonl:L24)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L25",
+      "id": "340f36a07d4086bf2cee6bcd561d413b8bba637e",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '340f36a07d4086bf2cee6bcd561d413b8bba637e' (visto antes en sft_formalize.jsonl:L25)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L26",
+      "id": "97763cfd5b4b9b03dc0b7fcf332da4ff4a5854e8",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '97763cfd5b4b9b03dc0b7fcf332da4ff4a5854e8' (visto antes en sft_formalize.jsonl:L26)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L27",
+      "id": "8a2aadc9f5edce38de490b49d3f75add1f616f85",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '8a2aadc9f5edce38de490b49d3f75add1f616f85' (visto antes en sft_formalize.jsonl:L27)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L28",
+      "id": "6782221ee1e79a4e6f5909d2ba5785325266e2f1",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '6782221ee1e79a4e6f5909d2ba5785325266e2f1' (visto antes en sft_formalize.jsonl:L28)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L29",
+      "id": "ac2ac5a44d186c17694b3e2d2bf514a58094bf0b",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'ac2ac5a44d186c17694b3e2d2bf514a58094bf0b' (visto antes en sft_formalize.jsonl:L29)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L30",
+      "id": "553ce0768df862df297609142920e6e4c0bfa268",
+      "task": "other",
+      "split": "val",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '553ce0768df862df297609142920e6e4c0bfa268' (visto antes en sft_formalize.jsonl:L30)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L31",
+      "id": "352bf7dcde70aa6c8aca5104e12004641b5a744f",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '352bf7dcde70aa6c8aca5104e12004641b5a744f' (visto antes en sft_formalize.jsonl:L31)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L32",
+      "id": "432ddc21ca98025e9b1a616011d8b8cd3e09fdc3",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '432ddc21ca98025e9b1a616011d8b8cd3e09fdc3' (visto antes en sft_formalize.jsonl:L32)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L33",
+      "id": "51ce2fa1be1f5b2b72ae26b64efbdf2c0fed466c",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '51ce2fa1be1f5b2b72ae26b64efbdf2c0fed466c' (visto antes en sft_formalize.jsonl:L33)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L34",
+      "id": "d82a0369096707883d998103747bdf6d18e23957",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'd82a0369096707883d998103747bdf6d18e23957' (visto antes en sft_formalize.jsonl:L34)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L35",
+      "id": "62541fac584dcaedd78f82c5dde0dc90af834114",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '62541fac584dcaedd78f82c5dde0dc90af834114' (visto antes en sft_formalize.jsonl:L35)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L36",
+      "id": "921dc6e1da3a7545983df8626c3abe5da2c823db",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '921dc6e1da3a7545983df8626c3abe5da2c823db' (visto antes en sft_formalize.jsonl:L36)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L37",
+      "id": "5aff328aac9541aa5db944b3ba83204842bc0e3f",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '5aff328aac9541aa5db944b3ba83204842bc0e3f' (visto antes en sft_formalize.jsonl:L37)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L38",
+      "id": "965bcf54ba50ba598174759fc862bb165c4b222c",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '965bcf54ba50ba598174759fc862bb165c4b222c' (visto antes en sft_formalize.jsonl:L38)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L39",
+      "id": "12b492e5f7ff1fa9ec6b477c67920fc31e6add03",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '12b492e5f7ff1fa9ec6b477c67920fc31e6add03' (visto antes en sft_formalize.jsonl:L39)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L40",
+      "id": "09aa6276cf24f5674a6b4d97c2f2df7b73e78750",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '09aa6276cf24f5674a6b4d97c2f2df7b73e78750' (visto antes en sft_formalize.jsonl:L40)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L41",
+      "id": "83a5c7193e314f2e43a004c1a25221d2d8c324f6",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '83a5c7193e314f2e43a004c1a25221d2d8c324f6' (visto antes en sft_formalize.jsonl:L41)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L42",
+      "id": "2cfcc32ff978e39657f576a204c402772f83ddf9",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '2cfcc32ff978e39657f576a204c402772f83ddf9' (visto antes en sft_formalize.jsonl:L42)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L43",
+      "id": "c999350a2da0e6c4955835dd6658a9a87e20c456",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'c999350a2da0e6c4955835dd6658a9a87e20c456' (visto antes en sft_formalize.jsonl:L43)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L44",
+      "id": "cd0aedc575bf7985dc147ded46655d78d67f843c",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'cd0aedc575bf7985dc147ded46655d78d67f843c' (visto antes en sft_formalize.jsonl:L44)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L45",
+      "id": "e4c43977f2b60fabe5fba6ea57d37d73b1049faf",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'e4c43977f2b60fabe5fba6ea57d37d73b1049faf' (visto antes en sft_formalize.jsonl:L45)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L46",
+      "id": "f35a2c5fa37aa0d09f47cbd5e22be986c283cce4",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'f35a2c5fa37aa0d09f47cbd5e22be986c283cce4' (visto antes en sft_formalize.jsonl:L46)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L47",
+      "id": "48df03eb1c0693dbd150728b05cbe9ca420a1719",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '48df03eb1c0693dbd150728b05cbe9ca420a1719' (visto antes en sft_formalize.jsonl:L47)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L48",
+      "id": "4b4906d7e69b1e4a9c0e1ed01ab982e8a4b381a3",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '4b4906d7e69b1e4a9c0e1ed01ab982e8a4b381a3' (visto antes en sft_formalize.jsonl:L48)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L49",
+      "id": "aef4ac2bebd18c8271c6481ad3fb0c9b013a571a",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'aef4ac2bebd18c8271c6481ad3fb0c9b013a571a' (visto antes en sft_formalize.jsonl:L49)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L50",
+      "id": "bb8b320aea26e557c2d7c36747e73e2e2ad6d76d",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'bb8b320aea26e557c2d7c36747e73e2e2ad6d76d' (visto antes en sft_formalize.jsonl:L50)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L51",
+      "id": "402a780f1af62c66b88d9d9e467507e788bea58e",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '402a780f1af62c66b88d9d9e467507e788bea58e' (visto antes en sft_formalize.jsonl:L51)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L52",
+      "id": "60de7d5a68af9842745d05baa9e9bdd39dab7d07",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '60de7d5a68af9842745d05baa9e9bdd39dab7d07' (visto antes en sft_formalize.jsonl:L52)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L53",
+      "id": "8fdfaf91c08b4f383cac78219e58ca29ce4af4b0",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '8fdfaf91c08b4f383cac78219e58ca29ce4af4b0' (visto antes en sft_formalize.jsonl:L53)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L54",
+      "id": "4700db19fe7c0f0d4be34df36b7be909a6cb6280",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '4700db19fe7c0f0d4be34df36b7be909a6cb6280' (visto antes en sft_formalize.jsonl:L54)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L55",
+      "id": "1fae697d46751777fcba1af3942e6bba75f2508d",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '1fae697d46751777fcba1af3942e6bba75f2508d' (visto antes en sft_formalize.jsonl:L55)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L56",
+      "id": "c412dd07bda66546d9297488219f10866eb52b64",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'c412dd07bda66546d9297488219f10866eb52b64' (visto antes en sft_formalize.jsonl:L56)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L57",
+      "id": "8290733b49d69919117b520f19443dda752497d9",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '8290733b49d69919117b520f19443dda752497d9' (visto antes en sft_formalize.jsonl:L57)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L58",
+      "id": "f6e58b1c2bd6a29fefa2189e973231ab69209784",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'f6e58b1c2bd6a29fefa2189e973231ab69209784' (visto antes en sft_formalize.jsonl:L58)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L59",
+      "id": "09ed4e7963cf7fc37f563a35739d0bb52e487d25",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '09ed4e7963cf7fc37f563a35739d0bb52e487d25' (visto antes en sft_formalize.jsonl:L59)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L60",
+      "id": "56c7b269322e7fa4c7c74354dfe8dcf499c30ae8",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '56c7b269322e7fa4c7c74354dfe8dcf499c30ae8' (visto antes en sft_formalize.jsonl:L60)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L61",
+      "id": "da37ae4a22872299e1a3dea399a4a4407e78ae2b",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'da37ae4a22872299e1a3dea399a4a4407e78ae2b' (visto antes en sft_formalize.jsonl:L61)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L62",
+      "id": "7a336eae24858c0ffd9eba4e799967c83598151b",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '7a336eae24858c0ffd9eba4e799967c83598151b' (visto antes en sft_formalize.jsonl:L62)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L63",
+      "id": "3dfaf68e00e68affa28addf198b5efe50f95feaa",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '3dfaf68e00e68affa28addf198b5efe50f95feaa' (visto antes en sft_formalize.jsonl:L63)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L64",
+      "id": "500794712903887aafe47e567242a2c6089408e2",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '500794712903887aafe47e567242a2c6089408e2' (visto antes en sft_formalize.jsonl:L64)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L65",
+      "id": "255b6224b2593aca2b7bc552a0ec0e32631f2fa4",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '255b6224b2593aca2b7bc552a0ec0e32631f2fa4' (visto antes en sft_formalize.jsonl:L65)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L66",
+      "id": "f632e8d5e63e7c802a5d82467393dd1fc220bc83",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'f632e8d5e63e7c802a5d82467393dd1fc220bc83' (visto antes en sft_formalize.jsonl:L66)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L67",
+      "id": "2cd7f4b908314f3ee8a0573f2a99e1ab387d31f8",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '2cd7f4b908314f3ee8a0573f2a99e1ab387d31f8' (visto antes en sft_formalize.jsonl:L67)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L68",
+      "id": "e0657fd82bd63e913181311eaeb1bc7cec254be0",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'e0657fd82bd63e913181311eaeb1bc7cec254be0' (visto antes en sft_formalize.jsonl:L68)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L69",
+      "id": "445181349ce55dda4db19c628f2750b008f71a20",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '445181349ce55dda4db19c628f2750b008f71a20' (visto antes en sft_formalize.jsonl:L69)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L70",
+      "id": "83b5d5cae5251cdab78496b84862de379715ea84",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '83b5d5cae5251cdab78496b84862de379715ea84' (visto antes en sft_formalize.jsonl:L70)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L71",
+      "id": "8ef146dbb8f2dac2021d138127a14cd06c2fe515",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '8ef146dbb8f2dac2021d138127a14cd06c2fe515' (visto antes en sft_formalize.jsonl:L71)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L72",
+      "id": "46c7731dd8c7f64dbcb0c3b66172ba53c5d3d602",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '46c7731dd8c7f64dbcb0c3b66172ba53c5d3d602' (visto antes en sft_formalize.jsonl:L72)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L73",
+      "id": "9bae822f5153467af88f51c4af3d2117d16d9618",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '9bae822f5153467af88f51c4af3d2117d16d9618' (visto antes en sft_formalize.jsonl:L73)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L74",
+      "id": "40567162830666fd271a18c6e77f5f19739e2fdf",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '40567162830666fd271a18c6e77f5f19739e2fdf' (visto antes en sft_formalize.jsonl:L74)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L75",
+      "id": "850a5aefa9ab76b1e2c8e7b5640b38a2a2b3c743",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '850a5aefa9ab76b1e2c8e7b5640b38a2a2b3c743' (visto antes en sft_formalize.jsonl:L75)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L76",
+      "id": "003509af6aa342dcadb9764a22f385b84dc58e2b",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '003509af6aa342dcadb9764a22f385b84dc58e2b' (visto antes en sft_formalize.jsonl:L76)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L77",
+      "id": "6a16d7acb535f185d47f67baef02328942c558bd",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '6a16d7acb535f185d47f67baef02328942c558bd' (visto antes en sft_formalize.jsonl:L77)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L78",
+      "id": "942f991283fa9bbbf91d1649aaafe9f10dbd5ff3",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '942f991283fa9bbbf91d1649aaafe9f10dbd5ff3' (visto antes en sft_formalize.jsonl:L78)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L79",
+      "id": "18639e84084acbd92e71b8fcd5d9cdfc9b8a0697",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '18639e84084acbd92e71b8fcd5d9cdfc9b8a0697' (visto antes en sft_formalize.jsonl:L79)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L80",
+      "id": "6cf7350eea8826d562706bb617bc566338bdd6e4",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '6cf7350eea8826d562706bb617bc566338bdd6e4' (visto antes en sft_formalize.jsonl:L80)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L81",
+      "id": "5575c0b2efeb52e782f24c03973a2c0d51fac939",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '5575c0b2efeb52e782f24c03973a2c0d51fac939' (visto antes en sft_formalize.jsonl:L81)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L82",
+      "id": "2895221bd2ea8c1f9185cd804a3adfebcc9b1372",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '2895221bd2ea8c1f9185cd804a3adfebcc9b1372' (visto antes en sft_formalize.jsonl:L82)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L83",
+      "id": "6fbb1b19658f9e361997f4f2c42766b9cf0a8937",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '6fbb1b19658f9e361997f4f2c42766b9cf0a8937' (visto antes en sft_formalize.jsonl:L83)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L84",
+      "id": "b65166af1ff11f8b7fd4254c5019acf562487a8a",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'b65166af1ff11f8b7fd4254c5019acf562487a8a' (visto antes en sft_formalize.jsonl:L84)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L85",
+      "id": "8bf914cfd7f6af46b4b321b46efa0864698a30ff",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '8bf914cfd7f6af46b4b321b46efa0864698a30ff' (visto antes en sft_formalize.jsonl:L85)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L86",
+      "id": "aba73843b568f3fb1d4a3a861767c0d34110d54c",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'aba73843b568f3fb1d4a3a861767c0d34110d54c' (visto antes en sft_formalize.jsonl:L86)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L87",
+      "id": "99833b503e1419a44606deced335733309338387",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '99833b503e1419a44606deced335733309338387' (visto antes en sft_formalize.jsonl:L87)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L88",
+      "id": "51d1aa10b570fd47f0b0897ea5eef2e6c8962ad0",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '51d1aa10b570fd47f0b0897ea5eef2e6c8962ad0' (visto antes en sft_formalize.jsonl:L88)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L89",
+      "id": "1251650219bafc7bffc266d27f8d3cbd6259fb3c",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '1251650219bafc7bffc266d27f8d3cbd6259fb3c' (visto antes en sft_formalize.jsonl:L89)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L90",
+      "id": "d62cc046b0e00df833661b3bce0981d61c87dff0",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'd62cc046b0e00df833661b3bce0981d61c87dff0' (visto antes en sft_formalize.jsonl:L90)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L91",
+      "id": "9844f9e95b611e94a5a7254afba2ccc9a18d7668",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '9844f9e95b611e94a5a7254afba2ccc9a18d7668' (visto antes en sft_formalize.jsonl:L91)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L92",
+      "id": "2d0663dfb3c866922e4d985ee18205cbe0833d42",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '2d0663dfb3c866922e4d985ee18205cbe0833d42' (visto antes en sft_formalize.jsonl:L92)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L93",
+      "id": "ac3daae565570fa439ef032631106896b1da74d8",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'ac3daae565570fa439ef032631106896b1da74d8' (visto antes en sft_formalize.jsonl:L93)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L94",
+      "id": "2456751ff264fec1078121df27daa54786680363",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '2456751ff264fec1078121df27daa54786680363' (visto antes en sft_formalize.jsonl:L94)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L95",
+      "id": "5aca948adf5a0b39add2f326de89cba6d6f1dc96",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '5aca948adf5a0b39add2f326de89cba6d6f1dc96' (visto antes en sft_formalize.jsonl:L95)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L96",
+      "id": "c31526295e081d48a3c5a3259c5ddb9a3983a6ae",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'c31526295e081d48a3c5a3259c5ddb9a3983a6ae' (visto antes en sft_formalize.jsonl:L96)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L97",
+      "id": "4c218a70dd36db8d3230599bad0b5aad1573f986",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '4c218a70dd36db8d3230599bad0b5aad1573f986' (visto antes en sft_formalize.jsonl:L97)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L98",
+      "id": "6dc7be1c6052f3ce00e2124de4dcd2f1535aa43b",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '6dc7be1c6052f3ce00e2124de4dcd2f1535aa43b' (visto antes en sft_formalize.jsonl:L98)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L99",
+      "id": "a38c415358b198d425ba46994a93d1db86423126",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'a38c415358b198d425ba46994a93d1db86423126' (visto antes en sft_formalize.jsonl:L99)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L100",
+      "id": "f080ae2f5bf0d21c3d0f37f91b7dc5b331fd4b85",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'f080ae2f5bf0d21c3d0f37f91b7dc5b331fd4b85' (visto antes en sft_formalize.jsonl:L100)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L101",
+      "id": "ca4334dde4b828fde3024c947b4a782d0be7ef2a",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'ca4334dde4b828fde3024c947b4a782d0be7ef2a' (visto antes en sft_formalize.jsonl:L101)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L102",
+      "id": "184671a9f65ee4005f7e1153ee802cd7f6d8bda4",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '184671a9f65ee4005f7e1153ee802cd7f6d8bda4' (visto antes en sft_formalize.jsonl:L102)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L103",
+      "id": "ad63368ab252c89e20ce6b410099e8f211873492",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'ad63368ab252c89e20ce6b410099e8f211873492' (visto antes en sft_formalize.jsonl:L103)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L104",
+      "id": "d93fb651213a7e33ece34cd010c7cba37da7ce9e",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'd93fb651213a7e33ece34cd010c7cba37da7ce9e' (visto antes en sft_formalize.jsonl:L104)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L105",
+      "id": "daaf380834bf81c23c282db2c17ae7ef0d4f0ec0",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'daaf380834bf81c23c282db2c17ae7ef0d4f0ec0' (visto antes en sft_formalize.jsonl:L105)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L106",
+      "id": "cd1004752101489a7ed6e46cc727181fa171c0f3",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'cd1004752101489a7ed6e46cc727181fa171c0f3' (visto antes en sft_formalize.jsonl:L106)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L107",
+      "id": "d234b7b8abbafaa1f372b87c6656cc29aebb49b8",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'd234b7b8abbafaa1f372b87c6656cc29aebb49b8' (visto antes en sft_formalize.jsonl:L107)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L108",
+      "id": "3f5c9fa1ef37f6177fa3426fdda8ad2f61aa6693",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '3f5c9fa1ef37f6177fa3426fdda8ad2f61aa6693' (visto antes en sft_formalize.jsonl:L108)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L109",
+      "id": "605620cff3674fe3087671ab8c22280bf3b79765",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '605620cff3674fe3087671ab8c22280bf3b79765' (visto antes en sft_formalize.jsonl:L109)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L110",
+      "id": "e1e5b9c30f26149e1826a9de40c959f2b8bbef5b",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'e1e5b9c30f26149e1826a9de40c959f2b8bbef5b' (visto antes en sft_formalize.jsonl:L110)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L111",
+      "id": "579ad18a66980da79e5e4a3b838007ad426ebb77",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '579ad18a66980da79e5e4a3b838007ad426ebb77' (visto antes en sft_formalize.jsonl:L111)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L112",
+      "id": "bdd897826aaf6a3081f5974fd6f7eeb1a73d7677",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'bdd897826aaf6a3081f5974fd6f7eeb1a73d7677' (visto antes en sft_formalize.jsonl:L112)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L113",
+      "id": "0ff4acfa06c940dad531d552aaef01656a26d713",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '0ff4acfa06c940dad531d552aaef01656a26d713' (visto antes en sft_formalize.jsonl:L113)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L114",
+      "id": "c9999785f87fb7f786d1a68d88e3bd9b306cf881",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'c9999785f87fb7f786d1a68d88e3bd9b306cf881' (visto antes en sft_formalize.jsonl:L114)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L115",
+      "id": "3e9a833a0521bd4eabf6470815f5b5b2294baeb0",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '3e9a833a0521bd4eabf6470815f5b5b2294baeb0' (visto antes en sft_formalize.jsonl:L115)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L116",
+      "id": "22c89d9a2d36a0a1af81d912a95508b92360950e",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '22c89d9a2d36a0a1af81d912a95508b92360950e' (visto antes en sft_formalize.jsonl:L116)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L117",
+      "id": "9a24f70dfd9d353d96e15087a570cac0ecb797e7",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '9a24f70dfd9d353d96e15087a570cac0ecb797e7' (visto antes en sft_formalize.jsonl:L117)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L118",
+      "id": "62ee2c790c3111677ceafc782c1e75374e09a3e3",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '62ee2c790c3111677ceafc782c1e75374e09a3e3' (visto antes en sft_formalize.jsonl:L118)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L119",
+      "id": "787caca58ce455306a7628d9445699c161b63b00",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '787caca58ce455306a7628d9445699c161b63b00' (visto antes en sft_formalize.jsonl:L119)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L120",
+      "id": "cbd0a09ce9c7d4133f05776cf88a38ecd3714bb8",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'cbd0a09ce9c7d4133f05776cf88a38ecd3714bb8' (visto antes en sft_formalize.jsonl:L120)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L121",
+      "id": "8a0ab6a4388a0d1f8d7a7935f1a121cd40356ddf",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '8a0ab6a4388a0d1f8d7a7935f1a121cd40356ddf' (visto antes en sft_formalize.jsonl:L121)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L122",
+      "id": "42d3a5c2c0e9df631458cea32ef9193d9b31f77e",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '42d3a5c2c0e9df631458cea32ef9193d9b31f77e' (visto antes en sft_formalize.jsonl:L122)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L123",
+      "id": "57c0e934e6d510f68d4779220b4db7af1a339065",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '57c0e934e6d510f68d4779220b4db7af1a339065' (visto antes en sft_formalize.jsonl:L123)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L124",
+      "id": "4e5cc936200f27b65bbdbf23f39097a08442bc3a",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '4e5cc936200f27b65bbdbf23f39097a08442bc3a' (visto antes en sft_formalize.jsonl:L124)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L125",
+      "id": "fd7382e9bc39be8b809e39770379f0f0ce07856c",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'fd7382e9bc39be8b809e39770379f0f0ce07856c' (visto antes en sft_formalize.jsonl:L125)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L126",
+      "id": "cb2b0938bdd0669b13085c4d8985ffbe8255d2b2",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'cb2b0938bdd0669b13085c4d8985ffbe8255d2b2' (visto antes en sft_formalize.jsonl:L126)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L127",
+      "id": "7686a3eb9c2749a638ca457653f6fbec5aa8839f",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '7686a3eb9c2749a638ca457653f6fbec5aa8839f' (visto antes en sft_formalize.jsonl:L127)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L128",
+      "id": "19a247928c2e3dd1d82c4addde3654d3dce9af5f",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '19a247928c2e3dd1d82c4addde3654d3dce9af5f' (visto antes en sft_formalize.jsonl:L128)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L129",
+      "id": "be44fa3feedb30b7886bcb295f066b526635325d",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'be44fa3feedb30b7886bcb295f066b526635325d' (visto antes en sft_formalize.jsonl:L129)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L130",
+      "id": "7c0143215ffe1a380ce51050849cdacdbea3f0f7",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '7c0143215ffe1a380ce51050849cdacdbea3f0f7' (visto antes en sft_formalize.jsonl:L130)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L131",
+      "id": "1578e8326a69f0a490e9fbc3acdfee853e2b564f",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '1578e8326a69f0a490e9fbc3acdfee853e2b564f' (visto antes en sft_formalize.jsonl:L131)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L132",
+      "id": "d2773444a677f833b7458adebec08a953359d2af",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'd2773444a677f833b7458adebec08a953359d2af' (visto antes en sft_formalize.jsonl:L132)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L133",
+      "id": "ac449f6c991c271a53145c1aac8bb1f2572fa2bf",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'ac449f6c991c271a53145c1aac8bb1f2572fa2bf' (visto antes en sft_formalize.jsonl:L133)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L134",
+      "id": "e223e339473ddf580582b161664d69022cacd774",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'e223e339473ddf580582b161664d69022cacd774' (visto antes en sft_formalize.jsonl:L134)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L135",
+      "id": "c1d4f839fb0dfdf30da197c5f27c0001fbc8fb4a",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'c1d4f839fb0dfdf30da197c5f27c0001fbc8fb4a' (visto antes en sft_formalize.jsonl:L135)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L136",
+      "id": "82c35660b94463e457332b460cf7dac30a93e830",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '82c35660b94463e457332b460cf7dac30a93e830' (visto antes en sft_formalize.jsonl:L136)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L137",
+      "id": "2aeb696773a7106a7cf3b1caecb67d85e3128221",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '2aeb696773a7106a7cf3b1caecb67d85e3128221' (visto antes en sft_formalize.jsonl:L137)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L138",
+      "id": "470a6a4ba02c9642f645d150c8ede489213affe6",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '470a6a4ba02c9642f645d150c8ede489213affe6' (visto antes en sft_formalize.jsonl:L138)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L139",
+      "id": "cc4c6110ba3e7f2a2fc2b5996bf3d035c4c271b0",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'cc4c6110ba3e7f2a2fc2b5996bf3d035c4c271b0' (visto antes en sft_formalize.jsonl:L139)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L140",
+      "id": "cc40e7171731fc589f2c52f61ffded5e768bf294",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'cc40e7171731fc589f2c52f61ffded5e768bf294' (visto antes en sft_formalize.jsonl:L140)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L141",
+      "id": "df900ea5243aa0b818da6f711e4cb69bc7c7cd5d",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'df900ea5243aa0b818da6f711e4cb69bc7c7cd5d' (visto antes en sft_formalize.jsonl:L141)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L142",
+      "id": "2cff4b0528a7cc7efa1620cd03c845fd299fa19c",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '2cff4b0528a7cc7efa1620cd03c845fd299fa19c' (visto antes en sft_formalize.jsonl:L142)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L143",
+      "id": "a1486bf6d1c311ec8cb9ef79fa2b2c1cf661ebd6",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'a1486bf6d1c311ec8cb9ef79fa2b2c1cf661ebd6' (visto antes en sft_formalize.jsonl:L143)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L144",
+      "id": "519e3267a6f217d0d1e4daea4a1846464d8ce75c",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '519e3267a6f217d0d1e4daea4a1846464d8ce75c' (visto antes en sft_formalize.jsonl:L144)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L145",
+      "id": "b87e5c8a6f0d56254df4f44f1dd09309b4b1a196",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'b87e5c8a6f0d56254df4f44f1dd09309b4b1a196' (visto antes en sft_formalize.jsonl:L145)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L146",
+      "id": "02fd5c429407d89c3cd8fa2a7e3e5532abbe2857",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '02fd5c429407d89c3cd8fa2a7e3e5532abbe2857' (visto antes en sft_formalize.jsonl:L146)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L147",
+      "id": "94cefc94a40421af41eed225369306745443ff9f",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '94cefc94a40421af41eed225369306745443ff9f' (visto antes en sft_formalize.jsonl:L147)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L148",
+      "id": "b966ad532082385c9e743c08da3bb8ce588d6fe6",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'b966ad532082385c9e743c08da3bb8ce588d6fe6' (visto antes en sft_formalize.jsonl:L148)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L149",
+      "id": "a59c30483b078d12a283da171893162018e29555",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'a59c30483b078d12a283da171893162018e29555' (visto antes en sft_formalize.jsonl:L149)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L150",
+      "id": "f8aec38b34628d3ee622392f98ea1be5b634f653",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'f8aec38b34628d3ee622392f98ea1be5b634f653' (visto antes en sft_formalize.jsonl:L150)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L151",
+      "id": "70acfdc08696e1aa546aec5a7f20ecbc627e996c",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '70acfdc08696e1aa546aec5a7f20ecbc627e996c' (visto antes en sft_formalize.jsonl:L151)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L152",
+      "id": "eb1ff83d6c4da0eb94a53618b25cf4c48116bb4e",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'eb1ff83d6c4da0eb94a53618b25cf4c48116bb4e' (visto antes en sft_formalize.jsonl:L152)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L153",
+      "id": "695c2987600bcb44c4cdd79bca102d293a977f2e",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '695c2987600bcb44c4cdd79bca102d293a977f2e' (visto antes en sft_formalize.jsonl:L153)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L154",
+      "id": "2506f31dffd3ad56f8bf17f1e1346a8d03088a8d",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '2506f31dffd3ad56f8bf17f1e1346a8d03088a8d' (visto antes en sft_formalize.jsonl:L154)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L155",
+      "id": "5150e98305850223f67540b0c37c9836cbad8bcd",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '5150e98305850223f67540b0c37c9836cbad8bcd' (visto antes en sft_formalize.jsonl:L155)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L156",
+      "id": "466c6ece11431e02d31abe27607c8de77d4b11bc",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '466c6ece11431e02d31abe27607c8de77d4b11bc' (visto antes en sft_formalize.jsonl:L156)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L157",
+      "id": "3b51f07ce44351af35973b283b64163ceb5ca4ac",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '3b51f07ce44351af35973b283b64163ceb5ca4ac' (visto antes en sft_formalize.jsonl:L157)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L158",
+      "id": "a6d1f50efc2185f97db716ffdd18b0b4da36987c",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'a6d1f50efc2185f97db716ffdd18b0b4da36987c' (visto antes en sft_formalize.jsonl:L158)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L159",
+      "id": "739f347617f089d84f025ed4b9cbb615144d9c24",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '739f347617f089d84f025ed4b9cbb615144d9c24' (visto antes en sft_formalize.jsonl:L159)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L160",
+      "id": "6c58927908aecfbbcbc866bac64a5b3ed4a8212f",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '6c58927908aecfbbcbc866bac64a5b3ed4a8212f' (visto antes en sft_formalize.jsonl:L160)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L161",
+      "id": "39c1f34b7633c6266711e3ae1cc710a0653e7de7",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '39c1f34b7633c6266711e3ae1cc710a0653e7de7' (visto antes en sft_formalize.jsonl:L161)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L162",
+      "id": "f1e5d45120cb74508566d2a43b6c83b2e165f0e7",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'f1e5d45120cb74508566d2a43b6c83b2e165f0e7' (visto antes en sft_formalize.jsonl:L162)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L163",
+      "id": "7e535f18bc7d3918c4f0db7e36d3e5a663388630",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '7e535f18bc7d3918c4f0db7e36d3e5a663388630' (visto antes en sft_formalize.jsonl:L163)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L164",
+      "id": "ce9038b3ee89f29a6d64f27f8875907446dc09c9",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'ce9038b3ee89f29a6d64f27f8875907446dc09c9' (visto antes en sft_formalize.jsonl:L164)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L165",
+      "id": "ce364280b43af59bc22300c18a0f6554dd77a6fd",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'ce364280b43af59bc22300c18a0f6554dd77a6fd' (visto antes en sft_formalize.jsonl:L165)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L166",
+      "id": "5c9bccf26f83dd79b0c3f40bf5aca1b13f42827b",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '5c9bccf26f83dd79b0c3f40bf5aca1b13f42827b' (visto antes en sft_formalize.jsonl:L166)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L167",
+      "id": "2238d1713b4080fa6fa3f5e1bca34fa46c3c13ce",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '2238d1713b4080fa6fa3f5e1bca34fa46c3c13ce' (visto antes en sft_formalize.jsonl:L167)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L168",
+      "id": "2da91dafe32bd730330c8ddedcf6acbe2dd26ac5",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '2da91dafe32bd730330c8ddedcf6acbe2dd26ac5' (visto antes en sft_formalize.jsonl:L168)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L169",
+      "id": "69be80de857bee1c2e43d8bf31b653d2f0081b71",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '69be80de857bee1c2e43d8bf31b653d2f0081b71' (visto antes en sft_formalize.jsonl:L169)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L170",
+      "id": "1bde32f046a8ee8ddbd7fcd3527b231d16ad6046",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '1bde32f046a8ee8ddbd7fcd3527b231d16ad6046' (visto antes en sft_formalize.jsonl:L170)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L171",
+      "id": "6a1f527c051fa42dcc75a691bf2d56847e24feee",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '6a1f527c051fa42dcc75a691bf2d56847e24feee' (visto antes en sft_formalize.jsonl:L171)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L172",
+      "id": "7cf0c798268a72b6e7f2c04dddce7c1036b2a779",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '7cf0c798268a72b6e7f2c04dddce7c1036b2a779' (visto antes en sft_formalize.jsonl:L172)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L173",
+      "id": "ba5000c319d3484c92192ea6a279d9b28add99dc",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'ba5000c319d3484c92192ea6a279d9b28add99dc' (visto antes en sft_formalize.jsonl:L173)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L174",
+      "id": "9537388aa2d63b76717b97ab054de77b2865c84e",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '9537388aa2d63b76717b97ab054de77b2865c84e' (visto antes en sft_formalize.jsonl:L174)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L175",
+      "id": "f97bd58665949a04ce8cc61bb7ecf475d4138823",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'f97bd58665949a04ce8cc61bb7ecf475d4138823' (visto antes en sft_formalize.jsonl:L175)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L176",
+      "id": "6494043869fb69184701ea052ffab7708a1bf243",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '6494043869fb69184701ea052ffab7708a1bf243' (visto antes en sft_formalize.jsonl:L176)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L177",
+      "id": "b9bca9e9051d06f3796994d23e9a6a8a7a89fc3d",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'b9bca9e9051d06f3796994d23e9a6a8a7a89fc3d' (visto antes en sft_formalize.jsonl:L177)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L178",
+      "id": "2833d53e8a3e1f4e87bc7da8f9aecbdb52ab584e",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '2833d53e8a3e1f4e87bc7da8f9aecbdb52ab584e' (visto antes en sft_formalize.jsonl:L178)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L179",
+      "id": "edf9ac188bdc61022ddb61091aedf009c96c48be",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'edf9ac188bdc61022ddb61091aedf009c96c48be' (visto antes en sft_formalize.jsonl:L179)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L180",
+      "id": "11714d6f4de8555677263d70223bf019ac971f07",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '11714d6f4de8555677263d70223bf019ac971f07' (visto antes en sft_formalize.jsonl:L180)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L181",
+      "id": "56453cde1e452a57b9d93b3f6ea7fed823b29b27",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '56453cde1e452a57b9d93b3f6ea7fed823b29b27' (visto antes en sft_formalize.jsonl:L181)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L182",
+      "id": "a28ca5ca463f320ed1c9d3069f168306cf745de0",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'a28ca5ca463f320ed1c9d3069f168306cf745de0' (visto antes en sft_formalize.jsonl:L182)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L183",
+      "id": "8c8e6df90d0032578baf38cd8bd353d792240b1c",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '8c8e6df90d0032578baf38cd8bd353d792240b1c' (visto antes en sft_formalize.jsonl:L183)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L184",
+      "id": "224fcb31dbca9f834a99babcc2234958b16edc53",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '224fcb31dbca9f834a99babcc2234958b16edc53' (visto antes en sft_formalize.jsonl:L184)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L185",
+      "id": "351d9466929620539f933e13ac4d5baf7357f705",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '351d9466929620539f933e13ac4d5baf7357f705' (visto antes en sft_formalize.jsonl:L185)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L186",
+      "id": "b25ebb7851854e5dcd8b8eca756fb545ca940093",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'b25ebb7851854e5dcd8b8eca756fb545ca940093' (visto antes en sft_formalize.jsonl:L186)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L187",
+      "id": "290f903df76306c613a60c6a966e1df31e796c57",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '290f903df76306c613a60c6a966e1df31e796c57' (visto antes en sft_formalize.jsonl:L187)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L188",
+      "id": "dc7cf52acc2d02cabae15e883cbe9973cbd53597",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'dc7cf52acc2d02cabae15e883cbe9973cbd53597' (visto antes en sft_formalize.jsonl:L188)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L189",
+      "id": "6a702aeed6d966a6b5ac4d2b497c74504df9a005",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '6a702aeed6d966a6b5ac4d2b497c74504df9a005' (visto antes en sft_formalize.jsonl:L189)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L190",
+      "id": "26b9b271185fed023f49345085185417eaca8127",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '26b9b271185fed023f49345085185417eaca8127' (visto antes en sft_formalize.jsonl:L190)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L191",
+      "id": "4b2ffe286a03f23f2ac59b28933b14580ae5afdc",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '4b2ffe286a03f23f2ac59b28933b14580ae5afdc' (visto antes en sft_formalize.jsonl:L191)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L192",
+      "id": "0202a7a15c0be6f41882f8cfe68127050525e907",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '0202a7a15c0be6f41882f8cfe68127050525e907' (visto antes en sft_formalize.jsonl:L192)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L193",
+      "id": "ff45eb9e3fe913b1a6542f0eed86dd23b5e9985a",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'ff45eb9e3fe913b1a6542f0eed86dd23b5e9985a' (visto antes en sft_formalize.jsonl:L193)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L194",
+      "id": "bcfc7b23d231f5824506748befecb0e48387cc7d",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'bcfc7b23d231f5824506748befecb0e48387cc7d' (visto antes en sft_formalize.jsonl:L194)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L195",
+      "id": "2cf4eb4ccef171a0fc600429df4a114a406ac101",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '2cf4eb4ccef171a0fc600429df4a114a406ac101' (visto antes en sft_formalize.jsonl:L195)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L196",
+      "id": "d095ab086d694359dfdc3966cac7b4e9939422c7",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'd095ab086d694359dfdc3966cac7b4e9939422c7' (visto antes en sft_formalize.jsonl:L196)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L197",
+      "id": "999ae9d713cb344b97f72394c835a85c17e8cc79",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '999ae9d713cb344b97f72394c835a85c17e8cc79' (visto antes en sft_formalize.jsonl:L197)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L198",
+      "id": "e121533a3b3a50556f2e473899770d96dc2ded91",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'e121533a3b3a50556f2e473899770d96dc2ded91' (visto antes en sft_formalize.jsonl:L198)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L199",
+      "id": "b711424c2ebb3ed95fe552c615b1568a72879afd",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'b711424c2ebb3ed95fe552c615b1568a72879afd' (visto antes en sft_formalize.jsonl:L199)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L200",
+      "id": "03df2887691a430452688f12d6d2a84e3bcfbce6",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '03df2887691a430452688f12d6d2a84e3bcfbce6' (visto antes en sft_formalize.jsonl:L200)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L201",
+      "id": "753d470d44c311cda3c7816fe6cfb4ffee52b818",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '753d470d44c311cda3c7816fe6cfb4ffee52b818' (visto antes en sft_formalize.jsonl:L201)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L202",
+      "id": "fc3ced5df0c6e40bbac05e3810b3387c1995307c",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'fc3ced5df0c6e40bbac05e3810b3387c1995307c' (visto antes en sft_formalize.jsonl:L202)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L203",
+      "id": "f04ca8452dd2743cbdc801dd013a29a64a4925cc",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'f04ca8452dd2743cbdc801dd013a29a64a4925cc' (visto antes en sft_formalize.jsonl:L203)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L204",
+      "id": "7b5c22010dc6fb13809975519249de1b5398ecfe",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '7b5c22010dc6fb13809975519249de1b5398ecfe' (visto antes en sft_formalize.jsonl:L204)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L205",
+      "id": "8a5c907d06400d883dcc05523fe0f069216cb2e6",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '8a5c907d06400d883dcc05523fe0f069216cb2e6' (visto antes en sft_formalize.jsonl:L205)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L206",
+      "id": "251c9a28381f98272ec90e9d7fa3a28240f30e32",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '251c9a28381f98272ec90e9d7fa3a28240f30e32' (visto antes en sft_formalize.jsonl:L206)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L207",
+      "id": "246e028e3460a2acc00203f8cbe2c02e6e0154d4",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '246e028e3460a2acc00203f8cbe2c02e6e0154d4' (visto antes en sft_formalize.jsonl:L207)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L208",
+      "id": "bfcd6504ffc7e15917ba2b99d06a044e7a8c6c25",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'bfcd6504ffc7e15917ba2b99d06a044e7a8c6c25' (visto antes en sft_formalize.jsonl:L208)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L209",
+      "id": "93b4c98e4dfa0a6290cb84c1023449946e1c8256",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '93b4c98e4dfa0a6290cb84c1023449946e1c8256' (visto antes en sft_formalize.jsonl:L209)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L210",
+      "id": "dbd392dbfd4f37702796f342a4926f59dc06714b",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'dbd392dbfd4f37702796f342a4926f59dc06714b' (visto antes en sft_formalize.jsonl:L210)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L211",
+      "id": "981355942d87f9e4e0a09c2aff8c9b93bf8a6018",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '981355942d87f9e4e0a09c2aff8c9b93bf8a6018' (visto antes en sft_formalize.jsonl:L211)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L212",
+      "id": "efcd2098ac0b116e088100a5e872444008c696a4",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'efcd2098ac0b116e088100a5e872444008c696a4' (visto antes en sft_formalize.jsonl:L212)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L213",
+      "id": "1e22281629d80b98bf6c9c78c8a469655f13392e",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '1e22281629d80b98bf6c9c78c8a469655f13392e' (visto antes en sft_formalize.jsonl:L213)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L214",
+      "id": "04a1749edbfb3beae7308f2734e156f902522afb",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '04a1749edbfb3beae7308f2734e156f902522afb' (visto antes en sft_formalize.jsonl:L214)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L215",
+      "id": "fadb20c785dc83eee0d3f888694e5095d96ccd61",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'fadb20c785dc83eee0d3f888694e5095d96ccd61' (visto antes en sft_formalize.jsonl:L215)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L216",
+      "id": "1798964b9f6d3b31eaf2a2c5e96177d918759a1b",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '1798964b9f6d3b31eaf2a2c5e96177d918759a1b' (visto antes en sft_formalize.jsonl:L216)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L217",
+      "id": "035835218157d8345ca412fd71b1930aa2387b5e",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '035835218157d8345ca412fd71b1930aa2387b5e' (visto antes en sft_formalize.jsonl:L217)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L218",
+      "id": "9abd2eb7b25403eb7a5d7f43c4e31b4592ee4ef7",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '9abd2eb7b25403eb7a5d7f43c4e31b4592ee4ef7' (visto antes en sft_formalize.jsonl:L218)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L219",
+      "id": "017c32c7ac1921d74c85331f2d84324b4a8ed1a7",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '017c32c7ac1921d74c85331f2d84324b4a8ed1a7' (visto antes en sft_formalize.jsonl:L219)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L220",
+      "id": "756553393eb6c2eb60321b649e941a5698c53bb6",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '756553393eb6c2eb60321b649e941a5698c53bb6' (visto antes en sft_formalize.jsonl:L220)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L221",
+      "id": "4b5bab2dfa95ef3de96a1dfb734e56c96965ad4c",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '4b5bab2dfa95ef3de96a1dfb734e56c96965ad4c' (visto antes en sft_formalize.jsonl:L221)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L222",
+      "id": "5477ce1771b599066f470653d0147f6da7178807",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '5477ce1771b599066f470653d0147f6da7178807' (visto antes en sft_formalize.jsonl:L222)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L223",
+      "id": "a2ab446c40bbbc86aded2c216618329c3257d73e",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'a2ab446c40bbbc86aded2c216618329c3257d73e' (visto antes en sft_formalize.jsonl:L223)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L224",
+      "id": "04ab5f2488c9bc7b38941c698059ae16271dca66",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '04ab5f2488c9bc7b38941c698059ae16271dca66' (visto antes en sft_formalize.jsonl:L224)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L225",
+      "id": "31d3ae8736fb1486e4a319b1713e4b16097d4a97",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '31d3ae8736fb1486e4a319b1713e4b16097d4a97' (visto antes en sft_formalize.jsonl:L225)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L226",
+      "id": "2ef9db1f71ba20f460b5a5a2532df69a1611189c",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '2ef9db1f71ba20f460b5a5a2532df69a1611189c' (visto antes en sft_formalize.jsonl:L226)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L227",
+      "id": "73bbbaad00906952338374412c901e1ca280a542",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '73bbbaad00906952338374412c901e1ca280a542' (visto antes en sft_formalize.jsonl:L227)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L228",
+      "id": "54462216c72cbdf259038adee5e28d0addac6cc8",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '54462216c72cbdf259038adee5e28d0addac6cc8' (visto antes en sft_formalize.jsonl:L228)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L229",
+      "id": "3a1689e3da846b0f1799c5533cec871fe3688ddc",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '3a1689e3da846b0f1799c5533cec871fe3688ddc' (visto antes en sft_formalize.jsonl:L229)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L230",
+      "id": "0aea2ff379927cf3ba58bdc5383ca5f3560fda0b",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '0aea2ff379927cf3ba58bdc5383ca5f3560fda0b' (visto antes en sft_formalize.jsonl:L230)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L231",
+      "id": "fb2573955f05486b95221cab449902ee660cec00",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'fb2573955f05486b95221cab449902ee660cec00' (visto antes en sft_formalize.jsonl:L231)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L232",
+      "id": "fa7ccba9be7e705e2f29c709fb419fe6842765e7",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'fa7ccba9be7e705e2f29c709fb419fe6842765e7' (visto antes en sft_formalize.jsonl:L232)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L233",
+      "id": "61a9dfffaad2ba162ababaad8bc81cde53d38952",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '61a9dfffaad2ba162ababaad8bc81cde53d38952' (visto antes en sft_formalize.jsonl:L233)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L234",
+      "id": "4860948ffd0e7022b7b96fece1daf9f3b5052fc8",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '4860948ffd0e7022b7b96fece1daf9f3b5052fc8' (visto antes en sft_formalize.jsonl:L234)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L235",
+      "id": "ba9ac16d30ca16fdc3fa83aa79eefa9628d2a48d",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'ba9ac16d30ca16fdc3fa83aa79eefa9628d2a48d' (visto antes en sft_formalize.jsonl:L235)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L236",
+      "id": "ff2af168d70fcefe5ab597d2f768f5e942a15715",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'ff2af168d70fcefe5ab597d2f768f5e942a15715' (visto antes en sft_formalize.jsonl:L236)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L237",
+      "id": "061882e8998be5e805557fa6cf242199c6eed3a3",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '061882e8998be5e805557fa6cf242199c6eed3a3' (visto antes en sft_formalize.jsonl:L237)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L238",
+      "id": "d9e7bec933d17cbc9cb4344b2e5ba0dc29a94e42",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'd9e7bec933d17cbc9cb4344b2e5ba0dc29a94e42' (visto antes en sft_formalize.jsonl:L238)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L239",
+      "id": "2a9e9fe42a5c28cc0acca81d529046ebcc0623d4",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '2a9e9fe42a5c28cc0acca81d529046ebcc0623d4' (visto antes en sft_formalize.jsonl:L239)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L240",
+      "id": "fa17defc6a886dc6e95eebf24007a261067c2db6",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'fa17defc6a886dc6e95eebf24007a261067c2db6' (visto antes en sft_formalize.jsonl:L240)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L241",
+      "id": "aa99b8c22370829cab907ade7d4d09fc6c40e8b4",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'aa99b8c22370829cab907ade7d4d09fc6c40e8b4' (visto antes en sft_formalize.jsonl:L241)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L242",
+      "id": "40b0f8afdb258178f25ac557349ccc452324407f",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '40b0f8afdb258178f25ac557349ccc452324407f' (visto antes en sft_formalize.jsonl:L242)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L243",
+      "id": "b070563e5e9b0a4b4d9192ee99157936703d7e5d",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'b070563e5e9b0a4b4d9192ee99157936703d7e5d' (visto antes en sft_formalize.jsonl:L243)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L244",
+      "id": "3799f162d26b7412cdec23d263811b7888cc1a50",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '3799f162d26b7412cdec23d263811b7888cc1a50' (visto antes en sft_formalize.jsonl:L244)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L245",
+      "id": "703c19803b329e04c762a20455e6d8e6e6490ffc",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '703c19803b329e04c762a20455e6d8e6e6490ffc' (visto antes en sft_formalize.jsonl:L245)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L246",
+      "id": "1d8c71cf4804053c22801ea34a07c576462ddaa9",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '1d8c71cf4804053c22801ea34a07c576462ddaa9' (visto antes en sft_formalize.jsonl:L246)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L247",
+      "id": "4784d4febd53abaefdeda136ad291b55bb9d654d",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '4784d4febd53abaefdeda136ad291b55bb9d654d' (visto antes en sft_formalize.jsonl:L247)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L248",
+      "id": "29e57b0a60f9ca94c217fadabeb02b6f5d4a1747",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '29e57b0a60f9ca94c217fadabeb02b6f5d4a1747' (visto antes en sft_formalize.jsonl:L248)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L249",
+      "id": "c8d3c6f214efd6aa682673c60ade1b8f64eae641",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'c8d3c6f214efd6aa682673c60ade1b8f64eae641' (visto antes en sft_formalize.jsonl:L249)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L250",
+      "id": "cdb00ce67c6d1cce8d31f801b44a511e92c29473",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'cdb00ce67c6d1cce8d31f801b44a511e92c29473' (visto antes en sft_formalize.jsonl:L250)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L251",
+      "id": "6565726589e87763dedede96f6a692ece2f6d686",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '6565726589e87763dedede96f6a692ece2f6d686' (visto antes en sft_formalize.jsonl:L251)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L252",
+      "id": "564a1ec09a7ce0a9289eed934be18600dcbe706b",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '564a1ec09a7ce0a9289eed934be18600dcbe706b' (visto antes en sft_formalize.jsonl:L252)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L253",
+      "id": "a3867fe7e3676b30edbbffcc110b65538da09815",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'a3867fe7e3676b30edbbffcc110b65538da09815' (visto antes en sft_formalize.jsonl:L253)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L254",
+      "id": "894a0137dda0fcbf44891f1af4b6f0edc64c1e5d",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '894a0137dda0fcbf44891f1af4b6f0edc64c1e5d' (visto antes en sft_formalize.jsonl:L254)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L255",
+      "id": "a8ef58658aeb2ee971bc1fd074544db4dd60e6a6",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'a8ef58658aeb2ee971bc1fd074544db4dd60e6a6' (visto antes en sft_formalize.jsonl:L255)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L256",
+      "id": "6d4edbee0c3d837a5fc080c6d645a1e8f1968ae8",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '6d4edbee0c3d837a5fc080c6d645a1e8f1968ae8' (visto antes en sft_formalize.jsonl:L256)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L257",
+      "id": "06c52aac8bf739c611682110a2434042a6e66bae",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '06c52aac8bf739c611682110a2434042a6e66bae' (visto antes en sft_formalize.jsonl:L257)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L258",
+      "id": "3be2c9e3ebe34f182f554211305951fb5640aee8",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '3be2c9e3ebe34f182f554211305951fb5640aee8' (visto antes en sft_formalize.jsonl:L258)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L259",
+      "id": "85cf9d3f98d6443024287d2041cccf235a79b75b",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '85cf9d3f98d6443024287d2041cccf235a79b75b' (visto antes en sft_formalize.jsonl:L259)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L260",
+      "id": "72e614d4e964fd974732f400930e5b154f3dd31a",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '72e614d4e964fd974732f400930e5b154f3dd31a' (visto antes en sft_formalize.jsonl:L260)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L261",
+      "id": "1fee1e0f049695d0f42f9853e617cd82244ed1bd",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '1fee1e0f049695d0f42f9853e617cd82244ed1bd' (visto antes en sft_formalize.jsonl:L261)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L262",
+      "id": "88398c119a3fb7758577cc07ea35a23740158ead",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '88398c119a3fb7758577cc07ea35a23740158ead' (visto antes en sft_formalize.jsonl:L262)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L263",
+      "id": "243499b7e984292d6b58cd0ec75f316d44f91081",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '243499b7e984292d6b58cd0ec75f316d44f91081' (visto antes en sft_formalize.jsonl:L263)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L264",
+      "id": "a9d7094fa3b05f5a6ef8988047f6841ffaa3d714",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'a9d7094fa3b05f5a6ef8988047f6841ffaa3d714' (visto antes en sft_formalize.jsonl:L264)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L265",
+      "id": "be5c2404c22846453e024ff2f90c56251d68e547",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'be5c2404c22846453e024ff2f90c56251d68e547' (visto antes en sft_formalize.jsonl:L265)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L266",
+      "id": "11dec5976eebd8f14b253bb4dc14e0394a11cf86",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '11dec5976eebd8f14b253bb4dc14e0394a11cf86' (visto antes en sft_formalize.jsonl:L266)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L267",
+      "id": "9a206e15c262b1aa5dadc989df54b8cef7662399",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '9a206e15c262b1aa5dadc989df54b8cef7662399' (visto antes en sft_formalize.jsonl:L267)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L268",
+      "id": "e6d753c3c0b9b8e86365f9c3afb2ddf5aa365d4c",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'e6d753c3c0b9b8e86365f9c3afb2ddf5aa365d4c' (visto antes en sft_formalize.jsonl:L268)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L269",
+      "id": "ec0acd92ac18228574f4376b65f9ea3446026b76",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'ec0acd92ac18228574f4376b65f9ea3446026b76' (visto antes en sft_formalize.jsonl:L269)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L270",
+      "id": "40a307146db2893a6a62d360cc2c760e60ad3f3d",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '40a307146db2893a6a62d360cc2c760e60ad3f3d' (visto antes en sft_formalize.jsonl:L270)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L271",
+      "id": "05153408c1a0bc1dc1a57ae6b04870ad2f3fa0e9",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '05153408c1a0bc1dc1a57ae6b04870ad2f3fa0e9' (visto antes en sft_formalize.jsonl:L271)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L272",
+      "id": "525e5c409cc4df9194dcb1fe1cf07359d1df02a3",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '525e5c409cc4df9194dcb1fe1cf07359d1df02a3' (visto antes en sft_formalize.jsonl:L272)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L273",
+      "id": "3c31e1396b3df6841af58987aa455e3c8cf5d4c8",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '3c31e1396b3df6841af58987aa455e3c8cf5d4c8' (visto antes en sft_formalize.jsonl:L273)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L274",
+      "id": "c5309be74247a407f07a9788aa6633fb89e4bb1c",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'c5309be74247a407f07a9788aa6633fb89e4bb1c' (visto antes en sft_formalize.jsonl:L274)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L275",
+      "id": "4d1d66127e8e0ba3e54e0e5481f16970744bd494",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '4d1d66127e8e0ba3e54e0e5481f16970744bd494' (visto antes en sft_formalize.jsonl:L275)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L276",
+      "id": "3c0b7cf44213fc1cdcf91d168b84812a79a7062c",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '3c0b7cf44213fc1cdcf91d168b84812a79a7062c' (visto antes en sft_formalize.jsonl:L276)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L277",
+      "id": "2483b6a1b2a5fa943344d7dda265dafc05e4575d",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '2483b6a1b2a5fa943344d7dda265dafc05e4575d' (visto antes en sft_formalize.jsonl:L277)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L278",
+      "id": "a20f0e3c4009c6ca6be0aadae2557c9577a8d000",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'a20f0e3c4009c6ca6be0aadae2557c9577a8d000' (visto antes en sft_formalize.jsonl:L278)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L279",
+      "id": "0bbd65ba7a7c79b55e8c9e2e15b78d6b9ca9ca7c",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '0bbd65ba7a7c79b55e8c9e2e15b78d6b9ca9ca7c' (visto antes en sft_formalize.jsonl:L279)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L280",
+      "id": "513c7b678a20d18940692d6d9e6c30e367ba9bd1",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '513c7b678a20d18940692d6d9e6c30e367ba9bd1' (visto antes en sft_formalize.jsonl:L280)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L281",
+      "id": "12b6f08fc34ef8aa665c7371b8f5f081cd85bd59",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '12b6f08fc34ef8aa665c7371b8f5f081cd85bd59' (visto antes en sft_formalize.jsonl:L281)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L282",
+      "id": "13617e7994d6c9975afb6be1b657387bee9f4492",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '13617e7994d6c9975afb6be1b657387bee9f4492' (visto antes en sft_formalize.jsonl:L282)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L283",
+      "id": "2279e948ab5cad359de001c45149c57c5f31d4ab",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '2279e948ab5cad359de001c45149c57c5f31d4ab' (visto antes en sft_formalize.jsonl:L283)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L284",
+      "id": "7879788932260d9cbc4388b4c7f33602001a833c",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '7879788932260d9cbc4388b4c7f33602001a833c' (visto antes en sft_formalize.jsonl:L284)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L285",
+      "id": "b37ef36d24e15dd907e1e1bbdfa552822cae12c3",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'b37ef36d24e15dd907e1e1bbdfa552822cae12c3' (visto antes en sft_formalize.jsonl:L285)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L286",
+      "id": "399207c8b10a9f4032ee718bf36bb36031178283",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '399207c8b10a9f4032ee718bf36bb36031178283' (visto antes en sft_formalize.jsonl:L286)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L287",
+      "id": "b1f4c9f5956ea4541e56cc370234045e893ef984",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'b1f4c9f5956ea4541e56cc370234045e893ef984' (visto antes en sft_formalize.jsonl:L287)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L288",
+      "id": "77434ec3b4b73b6be805cad4bce0d8c125230c4e",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '77434ec3b4b73b6be805cad4bce0d8c125230c4e' (visto antes en sft_formalize.jsonl:L288)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L289",
+      "id": "f7bc09ea025591362d30e463d7a29631ae41b346",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'f7bc09ea025591362d30e463d7a29631ae41b346' (visto antes en sft_formalize.jsonl:L289)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L290",
+      "id": "821127b6452fc4acdc17a0d291e4875b3a3ab502",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '821127b6452fc4acdc17a0d291e4875b3a3ab502' (visto antes en sft_formalize.jsonl:L290)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L291",
+      "id": "540bad6542554662967d4d887a918cf2bfd2be42",
+      "task": "other",
+      "split": "test_gen",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '540bad6542554662967d4d887a918cf2bfd2be42' (visto antes en sft_formalize.jsonl:L291)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L292",
+      "id": "7dda8d4353db14d4c78109dce4d32dc004adb79f",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '7dda8d4353db14d4c78109dce4d32dc004adb79f' (visto antes en sft_formalize.jsonl:L292)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L293",
+      "id": "081004824ed0de48854c2f72bed79a747286823c",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '081004824ed0de48854c2f72bed79a747286823c' (visto antes en sft_formalize.jsonl:L293)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L294",
+      "id": "501dd01b5f2ff3445979b797609530f2eaee2875",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '501dd01b5f2ff3445979b797609530f2eaee2875' (visto antes en sft_formalize.jsonl:L294)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L295",
+      "id": "b9ddbbf8c9af113dc0f810ab64ae25c86bf6a52f",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'b9ddbbf8c9af113dc0f810ab64ae25c86bf6a52f' (visto antes en sft_formalize.jsonl:L295)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L296",
+      "id": "873fda58b00dc833951c313feb9b38f8720c9852",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '873fda58b00dc833951c313feb9b38f8720c9852' (visto antes en sft_formalize.jsonl:L296)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L297",
+      "id": "d4d7698296970ab1f2045adb558cba8a43734e06",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado 'd4d7698296970ab1f2045adb558cba8a43734e06' (visto antes en sft_formalize.jsonl:L297)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L298",
+      "id": "3ed1fe2446e882e809798b733e72c0efcc42aa59",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '3ed1fe2446e882e809798b733e72c0efcc42aa59' (visto antes en sft_formalize.jsonl:L298)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L299",
+      "id": "88bc7d32c92c9a1682fa477deb7ac94003484edd",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '88bc7d32c92c9a1682fa477deb7ac94003484edd' (visto antes en sft_formalize.jsonl:L299)."
+      ]
+    },
+    {
+      "ref": "sft_extract.jsonl:L300",
+      "id": "0f07bffbb6d9b592c86e7297a8ef3fcc88d91078",
+      "task": "other",
+      "split": "train",
+      "errors": [
+        "Tarea desconocida 'extract' (esperadas: ['end2end', 'formalize', 'prove']).",
+        "ID duplicado '0f07bffbb6d9b592c86e7297a8ef3fcc88d91078' (visto antes en sft_formalize.jsonl:L300)."
+      ]
+    }
+  ]
+}

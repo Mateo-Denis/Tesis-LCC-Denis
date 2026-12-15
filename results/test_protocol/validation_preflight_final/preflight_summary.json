@@ -1,0 +1,16 @@
+{
+  "end_to_end_by_split_source_class": {
+    "val|ergotts|valid": 80
+  },
+  "end_to_end_rows": 80,
+  "inference_executed": false,
+  "max_new_tokens": 512,
+  "new_prove_test_rows_loaded": 0,
+  "partition": "validation",
+  "rows_by_task": {
+    "extract": 80,
+    "formalize": 61,
+    "prove": 100
+  },
+  "truncated_responses": "not determined; no inference executed"
+}

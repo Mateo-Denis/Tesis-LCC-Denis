@@ -1,0 +1,34 @@
+{
+  "verified": {
+    "python": {
+      "version": "3.12",
+      "precision": "minor version only; micro version not determined",
+      "evidence": "models/runs/M_modular/train_process.log contains /opt/tljh/user/lib/python3.12/site-packages"
+    },
+    "peft": {
+      "version": "0.21.2",
+      "evidence": "models/runs/M_modular/adapter_config.json peft_version"
+    }
+  },
+  "not_determined": [
+    "torch",
+    "transformers",
+    "accelerate",
+    "bitsandbytes",
+    "trl",
+    "datasets",
+    "tokenizers",
+    "safetensors",
+    "exact Python 3.12 patch version",
+    "GPU model and driver version"
+  ],
+  "hardware_log_observation": {
+    "total_vram_gb": 23.58,
+    "available_vram_at_start_gb": 23.08,
+    "source": "models/runs/M_modular/train_process.log"
+  },
+  "notes": [
+    "requirements-notebooks.txt contains matplotlib>=3.7 and does not pin the training environment.",
+    "The PyTorch checkpoint warning mentions a future 2.5 behavior; it does not establish the installed PyTorch version."
+  ]
+}

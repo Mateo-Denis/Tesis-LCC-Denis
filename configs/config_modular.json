@@ -1,0 +1,16 @@
+{
+  "model_id": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+  "train_file": "data/processed/sft_modular_train.jsonl",
+  "val_file": "data/processed/sft_modular_val.jsonl",
+  "max_seq_tokens": 2048,
+  "lora_r": 32,
+  "lora_alpha": 64,
+  "lora_dropout": 0.05,
+  "batch_size": 1,
+  "gradient_accumulation_steps": 16,
+  "learning_rate": 0.0001,
+  "num_epochs": 2,
+  "eval_steps": 50,
+  "save_steps": 50,
+  "save_total_limit": 3
+}

@@ -1,0 +1,89 @@
+{
+  "capacity_after_exclusion": {
+    "invalid_distinct": 2110,
+    "valid_distinct": 12384
+  },
+  "complexity_definition": {
+    "complex": "all remaining examples",
+    "medium": "not simple, variables <= 5 and total formula AST nodes <= 15",
+    "simple": "variables <= 3 and total formula AST nodes <= 8"
+  },
+  "examples_by_class_and_complexity": {
+    "invalid:complex": 175,
+    "invalid:medium": 25,
+    "valid:complex": 159,
+    "valid:medium": 37,
+    "valid:simple": 4
+  },
+  "examples_per_class": 200,
+  "excluded_existing_canonical_structures": 680,
+  "heldout_fallacies_not_in_train": [
+    "antecedent_weakening",
+    "denying_a_conjunct"
+  ],
+  "heldout_fallacy_test_counts": {
+    "antecedent_weakening": 27,
+    "denying_a_conjunct": 27
+  },
+  "invalid_examples_by_fallacy": {
+    "affirming_a_disjunct": 6,
+    "affirming_the_consequent": 6,
+    "antecedent_weakening": 27,
+    "biconditional_from_one_direction": 7,
+    "conjunction_to_biconditional": 28,
+    "converse": 5,
+    "denying_a_conjunct": 27,
+    "denying_the_antecedent": 6,
+    "incomplete_hypothetical_chain": 27,
+    "inverse": 7,
+    "missing_premise_chain": 27,
+    "shared_consequent": 27
+  },
+  "labels": {
+    "invalid": 200,
+    "valid": 200
+  },
+  "overlap_with_existing_test_partitions": 0,
+  "overlap_with_train_validation_any_task": 0,
+  "seed": 43,
+  "test_file": "prove_test_seed43.jsonl",
+  "total_examples": 400,
+  "valid_examples_by_schema": {
+    "schema_1": 6,
+    "schema_10": 6,
+    "schema_11": 3,
+    "schema_12": 2,
+    "schema_13": 6,
+    "schema_14": 6,
+    "schema_15": 6,
+    "schema_16": 6,
+    "schema_17": 6,
+    "schema_18": 6,
+    "schema_19": 5,
+    "schema_2": 5,
+    "schema_20": 6,
+    "schema_21": 6,
+    "schema_22": 6,
+    "schema_23": 6,
+    "schema_24": 6,
+    "schema_25": 5,
+    "schema_26": 6,
+    "schema_27": 6,
+    "schema_28": 5,
+    "schema_29": 6,
+    "schema_3": 6,
+    "schema_30": 6,
+    "schema_31": 6,
+    "schema_32": 5,
+    "schema_33": 6,
+    "schema_34": 5,
+    "schema_36": 6,
+    "schema_37": 5,
+    "schema_4": 6,
+    "schema_5": 5,
+    "schema_6": 6,
+    "schema_7": 6,
+    "schema_8": 6,
+    "schema_9": 5
+  }
+}
